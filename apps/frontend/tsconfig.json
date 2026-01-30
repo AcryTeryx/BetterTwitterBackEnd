@@ -1,0 +1,12 @@
+{
+  "extends": "../../tsconfig.json", // Extend the config options from the root
+  "files": [],
+  "references": [
+    {
+      "path": "./tsconfig.app.json"
+    },
+    {
+      "path": "./tsconfig.node.json"
+    }
+  ]
+}
